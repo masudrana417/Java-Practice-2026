@@ -52,6 +52,8 @@ public class Variables {
 
         //static
         System.out.println("Static Name is: " + name);
+        //static int c = 0;
+        //above the line, when uncommented, will throw an error as static variables cannot be declared locally.
 
     }
 
